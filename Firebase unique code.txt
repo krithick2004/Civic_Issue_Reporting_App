@@ -1,0 +1,8 @@
+const firebaseConfig = {
+  apiKey: "AIzaSyAFGNyrD5NRMuQ5hJxDezri9GQD5r-k12Q",
+  authDomain: "civic-issue-reporter-14d4e.firebaseapp.com",
+  projectId: "civic-issue-reporter-14d4e",
+  storageBucket: "civic-issue-reporter-14d4e.firebasestorage.app",
+  messagingSenderId: "826065539",
+  appId: "1:826065539:web:ec75d428599901eb0351b6"
+};
